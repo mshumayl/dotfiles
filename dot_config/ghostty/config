@@ -1,3 +1,64 @@
 copy-on-select = true
 clipboard-paste-protection = false
+
+# Styles
+font-family = Iosevka Term
+# font-family = Intel One Mono
+# font-family = IBM Plex Mono
+# font-family = Google Sans Code
+# font-family = Input Mono
+# font-family = CommitMono
+font-size = 14
 theme = Gruvbox Material Dark
+# theme = Gruvbox Material Light
+shell-integration-features = no-cursor
+cursor-style = block
+cursor-style-blink = true
+macos-window-buttons = hidden
+
+# Panes
+keybind = ctrl+h=goto_split:left
+keybind = ctrl+j=goto_split:bottom
+keybind = ctrl+k=goto_split:top
+keybind = ctrl+l=goto_split:right
+
+# Zoom
+# Leader is ctrl+g: ctrl+\ is the terminal workspace manager's prefix, and
+# Ghostty would swallow it before the inner session ever saw it.
+keybind = ctrl+g>z=toggle_split_zoom
+
+# Tab nav
+keybind = cmd+w=unbind
+keybind = ctrl+[=previous_tab
+keybind = ctrl+]=next_tab
+
+# Prompt navigation
+keybind = ctrl+g>[=jump_to_prompt:-1
+keybind = ctrl+g>]=jump_to_prompt:1
+
+# Vim-like scrollback normal mode (alt+v to enter)
+keybind = alt+v=activate_key_table:vim
+keybind = vim/j=adjust_selection:down
+keybind = vim/k=adjust_selection:up
+keybind = vim/ctrl+d=scroll_page_down
+keybind = vim/ctrl+u=scroll_page_up
+keybind = vim/ctrl+f=scroll_page_down
+keybind = vim/ctrl+b=scroll_page_up
+keybind = vim/shift+j=scroll_page_down
+keybind = vim/shift+k=scroll_page_up
+keybind = vim/g>g=scroll_to_top
+keybind = vim/shift+g=scroll_to_bottom
+keybind = vim/h=adjust_selection:left
+keybind = vim/l=adjust_selection:right
+keybind = vim/shift+h=adjust_selection:beginning_of_line
+keybind = vim/shift+l=adjust_selection:end_of_line
+keybind = vim/zero=adjust_selection:beginning_of_line
+keybind = vim/four=adjust_selection:end_of_line
+keybind = vim/v=copy_to_clipboard
+keybind = vim/y=copy_to_clipboard
+keybind = vim/slash=start_search
+keybind = vim/n=navigate_search:next
+keybind = vim/escape=deactivate_key_table
+keybind = vim/q=deactivate_key_table
+keybind = vim/i=deactivate_key_table
+

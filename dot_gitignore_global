@@ -1,10 +1,31 @@
 .DS_Store
+
 .cursor/
+CLAUDE.md
+AGENTS.md
+.claude/
+.github/agents/claude-agent-adapter.md
+.opencode/
+.superset
+ralph.log
+.ralph.pid
+tasks.json
+docs/plans/
+docs/tasks/
+prd.json
 
 .agents/
 .copilot/
+
 /bin/
 .vscode/
 .gitconfig
 launch.json
 .shumayl/
+output.log
+coverage.out
+
+# Local-build Go CLI binaries produced alongside their cmd/ package
+test-ratchet
+
+**/.claude/settings.local.json

@@ -1,14 +1,16 @@
 
 . "$HOME/.local/bin/env"
 export PATH=$PATH:$GOPATH/bin
-export PATH=$PATH:/Users/s.asmawi/go/bin
+export PATH=$PATH:$HOME/go/bin
 
 alias tmux="arch -arm64 tmux"
 alias hst='history | grep'
 alias vim='nvim'
 alias bim='nvim'
-alias opencode='opencode --agent plan'
 alias upx='caffeinate -d'
+
+# Machine-local config (work aliases and functions), kept out of the dotfiles repo.
+[[ -r ~/.zshrc.local ]] && source ~/.zshrc.local
 
 export TMUX_TMPDIR="$HOME/.local/share/tmux"
 mkdir -p "$TMUX_TMPDIR"
@@ -25,3 +27,18 @@ plugins=(
 source $ZSH/oh-my-zsh.sh
 
 export PATH="/Applications/Racket v8.18/bin:$PATH"
+
+# bun completions
+[ -s "$HOME/.bun/_bun" ] && source "$HOME/.bun/_bun"
+
+# bun
+export BUN_INSTALL="$HOME/.bun"
+export PATH="$BUN_INSTALL/bin:$PATH"
+
+
+export EDITOR=nvim
+
+# Herdr: record each terminal's last command for the copy-last key (ctrl-\ y).
+if [[ -r ~/.local/bin/herdr-shell.zsh ]]; then
+  source ~/.local/bin/herdr-shell.zsh
+fi
